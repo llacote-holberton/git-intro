@@ -1,3 +1,1 @@
-Message from main branch
-AND
-Message from feature branch
+Cchange from feature branch
